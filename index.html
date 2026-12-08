@@ -97,11 +97,11 @@
             <td style="padding:20px;width:100%;vertical-align:middle">
               <heading id="news">Recent News</heading>
               <p>
+                <b>[Nov 2026]</b>  Released <a target="_blank" href="https://arxiv.org/abs/2611.36878">HumanVQA</a>, a dataset of human baselines for VQA collected under controlled viewing conditions.<br>
                 <b>[Oct 2026]</b>  Released <a target="_blank" href="https://arxiv.org/abs/2610.30524">LLM2Cert</a> for agentic certificate synthesis and verification, together with the <a target="_blank" href="https://huggingface.co/datasets/FormalCert-AI/DynaCertBench">DynaCertBench</a> benchmark.<br>
                 <b>[Oct 2026]</b>  Released <a target="_blank" href="https://arxiv.org/abs/2610.24944">Épi</a>, a persistent, self-improving agent for autonomous research in math and beyond.<br>
                 <b>[Oct 2026]</b>  Released <a target="_blank" href="https://arxiv.org/abs/2610.04125">our new paper</a> on steering LLMs to control their consistency between self-report and behavior.<br>
                 <b>[Sep 2026]</b>  Excited to share that <a target="_blank" href="https://arxiv.org/abs/2608.09277">P³</a>, <a target="_blank" href="https://arxiv.org/abs/2608.13522">Vero</a>, and <a target="_blank" href="https://arxiv.org/abs/2606.12730">Rethinking Psychometric Evaluation of LLMs</a> have all been accepted to <b>NeurIPS 2026</b>!<br>
-                <b>[Sep 2026]</b>  Gave a guest lecture for <a target="_blank" href="https://jinming.tech/learn-ml-by-building/">CS 4824 / ECE 4424: Machine Learning</a> at Virginia Tech on Sep 14 (<a target="_blank" href="data/Formal Reasoning in AI.pdf">slides</a>).<br>
             </td>
           </tr>
         </tbody></table>
@@ -118,7 +118,7 @@
 				      <strong>(1) Formal reasoning.</strong> In mathematics, verifiability gives us a rare foundation for building dependable reasoning systems. I develop models and infrastructure <a href="#leandojo">[LeanDojo]</a> <a href="#leancopilot">[Lean Copilot]</a> that form a bidirectional loop between formal environments and ML systems, enabling efficient human-AI collaboration in theorem proving <a href="#leanuser">[Human-AI Formalization]</a>. Building on this loop, I move beyond static models toward adaptive agents that evolve with growing libraries <a href="#leanagent">[LeanAgent]</a> and expanding contexts <a href="#leanprogress">[LeanProgress]</a>, and further toward persistent agents that refine their methods across long-horizon, verifier-checked research <a href="#epi">[Épi]</a>. I also extend this line of work from mathematics to other formalizable domains, such as verified code generation <a href="#p3">[P³]</a> <a href="#vero">[Vero]</a> and certificate synthesis for dynamical systems <a href="#llm2cert">[LLM2Cert]</a>.
 				    </p>
 		        <p>
-				      <strong>(2) Informal reasoning.</strong> In open-ended natural-language settings, I continue to study how agents adapt <a href="#adaptation">[Adaptation]</a> <a href="#s2a">[Steer2Adapt]</a> and generalize <a href="#generalization">[Generalization]</a> <a href="#idiom">[Idiom]</a>. These goals, however, become inherently harder to pursue in the absence of symbolic verifiers or reliable reward signals. To fundamentally alleviate this challenge, one way forward is to develop meaningful agent-centered evaluations that elicit and capture rich behavioral signals across diverse real-world scenarios <a href="#interactive">[Interactive Evaluation]</a> <a href="#personality">[Personality Illusion]</a> <a href="#psychometric">[Psychometrics]</a>, and trace them down to model representations <a href="#representational">[Representational Control]</a>. Then at runtime, the complementary challenge is to equip reasoning systems to identify, mitigate, and resist failures as they inevitably arise <a href="#llmrf">[Reasoning Failures]</a> <a href="#a_not_b">[A-Not-B]</a>.
+				      <strong>(2) Informal reasoning.</strong> In open-ended natural-language settings, I continue to study how agents adapt <a href="#adaptation">[Adaptation]</a> <a href="#s2a">[Steer2Adapt]</a> and generalize <a href="#generalization">[Generalization]</a> <a href="#idiom">[Idiom]</a>. These goals, however, become inherently harder to pursue in the absence of symbolic verifiers or reliable reward signals. To fundamentally alleviate this challenge, one way forward is to develop meaningful agent-centered evaluations that elicit and capture rich behavioral signals across diverse real-world scenarios <a href="#interactive">[Interactive Evaluation]</a> <a href="#personality">[Personality Illusion]</a> <a href="#psychometric">[Psychometrics]</a>, compare them against carefully controlled human baselines <a href="#humanvqa">[HumanVQA]</a>, and trace them down to model representations <a href="#representational">[Representational Control]</a>. Then at runtime, the complementary challenge is to equip reasoning systems to identify, mitigate, and resist failures as they inevitably arise <a href="#llmrf">[Reasoning Failures]</a> <a href="#a_not_b">[A-Not-B]</a>.
             </p>
             <p>
 				      Earlier, I also worked on making reasoning systems more efficient through novel architecture design <a href="#delayspace">[Delay Space]</a> <a href="#delaynet">[DelayNet]</a>.
@@ -132,6 +132,41 @@
 		</table>
 
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+		  <tr onmouseout="humanvqa_stop()" onmouseover="humanvqa_start()" id="humanvqa">
+            <td style="padding:5px;width:17%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='humanvqa_image'>
+                  <img src='images/humanvqa-1.png' width="150">
+                </div>
+                <img src='images/humanvqa-2.png' width="150">
+              </div>
+              <script type="text/javascript">
+                function humanvqa_start() {
+                  document.getElementById('humanvqa_image').style.opacity = "1";
+                }
+                function humanvqa_stop() {
+                  document.getElementById('humanvqa_image').style.opacity = "0";
+                }
+                humanvqa_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:83%;vertical-align:middle">
+              <a target="_blank" href="https://arxiv.org/abs/2611.36878">
+                <papertitle>HumanVQA: Human Baselines for VQA Under Controlled Viewing Conditions</papertitle>
+              </a>
+              <br />
+              <a target="_blank" href="https://www.raphikang.com/">Raphi Kang</a>, <a target="_blank" href="https://www.linkedin.com/in/oliviaywang">Olivia Wang</a>, <a target="_blank" href="https://neuroscience.caltech.edu/people/katelyn-haly">Katelyn Haly</a>, <strong>Peiyang Song</strong>, <a target="_blank" href="https://www.ethanhu.xyz/">Hongyi Hu</a>, <a target="_blank" href="https://neuro.caltech.edu/">Shinsuke Shimojo</a>, and <a target="_blank" href="https://www.vision.caltech.edu/">Pietro Perona</a>
+              <br />
+              <em>Preprint</em>, 2026
+              <br />
+              <a target="_blank" href="https://arxiv.org/abs/2611.36878">arXiv</a>
+              <p></p>
+              <p>
+                VLMs are routinely compared against human baselines, but how reproducible are those baselines? Auditing 101 VQA benchmark reports, we find that roughly half include no human baseline and very few describe viewing conditions. HumanVQA collects 35,136 trials from 153 participants under four controlled viewing conditions and tests 20 VLMs on the same questions: viewing conditions alone shift human accuracy by up to 24 points, so whether a model exceeds humans depends on the protocol.
+              </p>
+            </td>
+          </tr>
 
 		  <tr onmouseout="llm2cert_stop()" onmouseover="llm2cert_start()" id="llm2cert">
             <td style="padding:5px;width:17%;vertical-align:middle">
@@ -427,7 +462,7 @@
                 <papertitle>Human Agency in Initial Human-AI Proof Formalization Workflows</papertitle>
               </a>
               <br />
-              <a target="_blank" href="https://collinskatie.github.io/">Katherine M. Collins</a>*, <a target="_blank" href="https://www.friederrr.org/">Simon Frieder</a>*, <a target="_blank" href="https://www.maths.cam.ac.uk/person/jcb234">Jonas Bayer</a>, <a target="_blank" href="https://uk.linkedin.com/in/jacob-loader-a47764181">Jacob Loader</a>, <a target="_blank" href="http://www.limjeck.com/">Jeck Lim</a>, <strong>Peiyang Song</strong>, <a target="_blank" href="https://www.fabianzaiser.com/">Fabian Zasier</a>, <a target="_blank" href="https://lexzhou.github.io/">Lexin Zhou</a>, <a target="_blank" href="https://lithiumda.github.io/">Shanda Li</a>, <a target="_blank" href="https://sites.google.com/view/s-looi/home">Shi-Zhuo Looi</a>, <a target="_blank" href="https://josephorallo.webs.upv.es/">Jose Hernandez-Orallo</a>, <a target="_blank" href="https://web.mit.edu/cocosci/josh.html">Joshua B. Tenenbaum</a>, <a target="_blank" href="https://cfreer.org/">Cameron Freer</a>, <a target="_blank" href="https://umangsbhatt.github.io/">Umang Bhatt</a>, <a target="_blank" href="https://mlg.eng.cam.ac.uk/adrian/">Adrian Weller</a>, <a target="_blank" href="https://valeriechen.github.io/">Valerie Chen</a>†, <a target="_blank" href="https://ilia10000.github.io/">Ilia Sucholutsky</a>† (* Equal Contribution, † Equal Advising)
+              <a target="_blank" href="https://collinskatie.github.io/">Katherine M. Collins</a>*, <a target="_blank" href="https://www.friederrr.org/">Simon Frieder</a>*, <a target="_blank" href="https://www.maths.cam.ac.uk/person/jcb234">Jonas Bayer</a>, <a target="_blank" href="https://uk.linkedin.com/in/jacob-loader-a47764181">Jacob Loader</a>, <a target="_blank" href="http://www.limjeck.com/">Jeck Lim</a>, <strong>Peiyang Song</strong>, <a target="_blank" href="https://www.fabianzaiser.com/">Fabian Zaiser</a>, <a target="_blank" href="https://lexzhou.github.io/">Lexin Zhou</a>, <a target="_blank" href="https://lithiumda.github.io/">Shanda Li</a>, <a target="_blank" href="https://sites.google.com/view/s-looi/home">Sam Looi</a>, <a target="_blank" href="https://web.mit.edu/cocosci/josh.html">Joshua B. Tenenbaum</a>, <a target="_blank" href="https://umangsbhatt.github.io/">Umang Bhatt</a>, <a target="_blank" href="https://mlg.eng.cam.ac.uk/adrian/">Adrian Weller</a>, <a target="_blank" href="https://josephorallo.webs.upv.es/">Jose Hernandez-Orallo</a>, <a target="_blank" href="https://cfreer.org/">Cameron Freer</a>, <a target="_blank" href="https://valeriechen.github.io/">Valerie Chen</a>†, and <a target="_blank" href="https://ilia10000.github.io/">Ilia Sucholutsky</a>† (* Equal Contribution, † Equal Advising)
               <br />
               <em>NeurIPS Workshop on Mathematical Reasoning and AI (MATH-AI)</em>, 2025
               <br />
@@ -464,7 +499,7 @@
                 <papertitle>Steer2Adapt: Dynamically Composing Steering Vectors Elicits Efficient Adaptation of LLMs</papertitle>
               </a>
               <br />
-              <a target="_blank" href="https://pengrui-han.github.io/">Pengrui Han</a>*, <a target="_blank" href="https://patrick-xu-py.github.io/xueqiang_patrick_xu/">Xueqiang Xu</a>*, <a target="_blank" href="https://keyangds.github.io/">Keyang Xuan</a>*, <strong>Peiyang Song</strong>, <a target="_blank" href="https://siruo2.notion.site/">Siru Ouyang</a>, <a target="_blank" href="https://runchu-tian.github.io/">Runchu Tian</a>, <a target="_blank" href="https://www.linkedin.com/in/yuqing-jiang-b41719281/">Yuqing Jiang</a>, <a target="_blank" href="https://qiancheng0.github.io/">Qian Cheng</a>, <a target="_blank" href="https://pat-jj.github.io/">Pengcheng Jiang</a>, <a target="_blank" href="https://gasolsun36.github.io/">Jiashuo Sun</a>, <a target="_blank" href="https://github.com/airevo2">Junxia Cui</a>, <a target="_blank" href="https://maszhongming.github.io/">Ming Zhong</a>, <a target="_blank" href="https://www.mit.edu/~geliu/">Ge Liu</a>, <a target="_blank" href="https://hanj.cs.illinois.edu/">Jiawei Han</a>, and <a target="_blank" href="https://cs.stanford.edu/~jiaxuan/">Jiaxuan You</a> (* Equal Contribution)
+              <a target="_blank" href="https://pengrui-han.github.io/">Pengrui Han</a>*, <a target="_blank" href="https://patrick-xu-py.github.io/xueqiang_patrick_xu/">Xueqiang Xu</a>*, <a target="_blank" href="https://keyangds.github.io/">Keyang Xuan</a>*, <strong>Peiyang Song</strong>, <a target="_blank" href="https://siruo2.notion.site/">Siru Ouyang</a>, <a target="_blank" href="https://runchu-tian.github.io/">Runchu Tian</a>, <a target="_blank" href="https://www.linkedin.com/in/yuqing-jiang-b41719281/">Yuqing Jiang</a>, <a target="_blank" href="https://qiancheng0.github.io/">Cheng Qian</a>, <a target="_blank" href="https://pat-jj.github.io/">Pengcheng Jiang</a>, <a target="_blank" href="https://gasolsun36.github.io/">Jiashuo Sun</a>, <a target="_blank" href="https://github.com/airevo2">Junxia Cui</a>, <a target="_blank" href="https://maszhongming.github.io/">Ming Zhong</a>, <a target="_blank" href="https://www.mit.edu/~geliu/">Ge Liu</a>, <a target="_blank" href="https://hanj.cs.illinois.edu/">Jiawei Han</a>, and <a target="_blank" href="https://cs.stanford.edu/~jiaxuan/">Jiaxuan You</a> (* Equal Contribution)
               <br />
               <em>ICLR Workshop on Representational Alignment (Re-Align)</em>, 2026
               <br />
@@ -591,7 +626,7 @@
               <br />
               <em>International Conference on Neuro-Symbolic Systems (NeuS)</em>, 2025
               <br />
-              <font color="red"><strong>1.3k+ stars on Github, ranking 2nd (only after Mathlib4) among all Lean projects</strong></font>
+              <font color="red"><strong>1.3k+ stars on GitHub</strong></font>
               <br />
               <a target="_blank" href="https://arxiv.org/abs/2404.12534">arXiv</a>
 			  /
@@ -1032,8 +1067,8 @@
             <td>
               <heading id="teaching">Teaching</heading>
               <ul>
-                <li><a target="_blank" href="https://cmu-mmml.github.io/">11-777: Multimodal Machine Learning</a>, Teaching Assistant @ CMU, Winter 2027. Instructors: <a target="_blank" href="https://www.cs.cmu.edu/~morency/">Louis-Philippe Morency</a> &amp; <a target="_blank" href="http://carlosbusso.com/">Carlos Busso</a></li>
-                <li><a target="_blank" href="https://jinming.tech/learn-ml-by-building/">CS 4824 / ECE 4424: Machine Learning</a>, Guest Lecturer @ Virginia Tech, Fall 2026. Host: <a target="_blank" href="https://jinming.tech/">Ming Jin</a></li>
+                <li><a target="_blank" href="https://cmu-mmml.github.io/">11-777: Multimodal Machine Learning</a>, Teaching Assistant @ CMU, Spring 2027. Instructors: <a target="_blank" href="https://www.cs.cmu.edu/~morency/">Louis-Philippe Morency</a> &amp; <a target="_blank" href="http://carlosbusso.com/">Carlos Busso</a></li>
+                <li><a target="_blank" href="https://jinming.tech/learn-ml-by-building/">CS 4824 / ECE 4424: Machine Learning</a>, Guest Lecturer @ Virginia Tech, Fall 2026 (<a target="_blank" href="data/Formal Reasoning in AI.pdf">slides</a>). Host: <a target="_blank" href="https://jinming.tech/">Ming Jin</a></li>
                 <li><a target="_blank" href="https://www.cms.caltech.edu/academics/courses/cs-38">CS 38/138: Algorithms</a>, Teaching Assistant @ Caltech, Spring 2026. Instructors: <a target="_blank" href="https://www.eas.caltech.edu/people/umahadev">Urmila Mahadev</a> &amp; <a target="_blank" href="https://www.cms.caltech.edu/people/clairer">Claire Ralph</a></li>
                 <li><a target="_blank" href="https://www.cms.caltech.edu/academics/courses/mecsee-133-ab">ME/CS/EE 133B: Robotics - Planning</a>, Teaching Assistant @ Caltech, Winter 2026. Instructor: <a target="_blank" href="https://scholar.google.com/citations?user=-YP8MJ0AAAAJ&hl=en">Günter Niemeyer</a></li>
                 <li><a target="_blank" href="https://www.cms.caltech.edu/academics/courses/mecsee-133-ab">ME/CS/EE 133A: Robotics - Kinematics</a>, Teaching Assistant @ Caltech, Fall 2025. Instructor: <a target="_blank" href="https://scholar.google.com/citations?user=-YP8MJ0AAAAJ&hl=en">Günter Niemeyer</a></li>
@@ -1047,7 +1082,7 @@
             <td>
               <heading id="service">Academic Services</heading>
               <ul>
-                <li><strong>Journal Reviewer</strong> @ ACM Computing Surveys, SPJ Intelligent Systems.</li>
+                <li><strong>Journal Reviewer</strong> @ ACM Computing Surveys, SPJ Intelligent Computing.</li>
                 <li><strong>Conference Reviewer</strong> @ NeurIPS, ICLR, ICML, COLM, ACL, EMNLP, NAACL, EACL, AACL, IJCNLP, etc.</li>
               </ul>
             </td>
@@ -1071,14 +1106,14 @@
             <td style="padding:0px">
               <br />
               <p style="text-align:right;font-size:small;">
-                Last updated: <b>November 2026</b>. Website template credit: <a target="_blank" href="https://jonbarron.info/" style="text-align:right;font-size:small;">Jon Barron</a>.
+                Last updated: <b>December 2026</b>. Website template credit: <a target="_blank" href="https://jonbarron.info/" style="text-align:right;font-size:small;">Jon Barron</a>.
               </p>
             </td>
           </tr>
         </tbody></table>
       </td>
     </tr>
-  </table>
+  </tbody></table>
   <script>
     (function () {
       var nav = document.querySelector('.section-nav');
