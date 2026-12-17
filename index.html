@@ -97,11 +97,11 @@
             <td style="padding:20px;width:100%;vertical-align:middle">
               <heading id="news">Recent News</heading>
               <p>
+                <b>[Dec 2026]</b>  Excited to share that <a target="_blank" href="https://arxiv.org/abs/2610.30524">LLM2Cert</a> and <a target="_blank" href="https://arxiv.org/abs/2610.04125">Representational Control over Self-Report &amp; Behavior Coherence in LLM Risk-Taking</a> have both been accepted to <b>ICLR 2027</b>!<br>
                 <b>[Dec 2026]</b>  Excited to share that our tutorial <i>Towards Proof-Carrying Physical Intelligence: Specification Gaps, Control Contracts, and Lean 4</i> has been accepted to the <a target="_blank" href="https://acc2027.a2c2.org/">2027 American Control Conference (ACC)</a> in Philadelphia!<br>
                 <b>[Dec 2026]</b>  Released <a target="_blank" href="https://arxiv.org/abs/2612.18003">Self-Awareness in Frontier Language Models</a>, introducing the Self-Awareness Index to measure how well models can predict their own behavior.<br>
                 <b>[Dec 2026]</b>  I will be at <b>NeurIPS 2026</b> in Atlanta, presenting our three accepted papers (<a target="_blank" href="https://arxiv.org/abs/2608.09277">P³</a>, <a target="_blank" href="https://arxiv.org/abs/2608.13522">Vero</a>, and <a target="_blank" href="https://arxiv.org/abs/2606.12730">Rethinking Psychometric Evaluation of LLMs</a>) and lead-organizing the <a target="_blank" href="https://mathai-2026.github.io/">MATH-AI workshop</a>. Feel free to reach out if you would like to catch up!<br>
                 <b>[Nov 2026]</b>  Released <a target="_blank" href="https://arxiv.org/abs/2611.36878">HumanVQA</a>, comparing model mechanisms with human baselines for VQA under controlled viewing conditions.<br>
-                <b>[Oct 2026]</b>  Released <a target="_blank" href="https://arxiv.org/abs/2610.30524">LLM2Cert</a> for agentic certificate synthesis and verification, together with the <a target="_blank" href="https://huggingface.co/datasets/FormalCert-AI/DynaCertBench">DynaCertBench</a> benchmark.<br>
             </td>
           </tr>
         </tbody></table>
@@ -132,6 +132,84 @@
 		</table>
 
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+		  <tr onmouseout="llm2cert_stop()" onmouseover="llm2cert_start()" id="llm2cert">
+            <td style="padding:5px;width:17%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='llm2cert_image'>
+                  <img src='images/llm2cert-1.png' width="150">
+                </div>
+                <img src='images/llm2cert-2.png' width="150">
+              </div>
+              <script type="text/javascript">
+                function llm2cert_start() {
+                  document.getElementById('llm2cert_image').style.opacity = "1";
+                }
+                function llm2cert_stop() {
+                  document.getElementById('llm2cert_image').style.opacity = "0";
+                }
+                llm2cert_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:83%;vertical-align:middle">
+              <a target="_blank" href="https://arxiv.org/abs/2610.30524">
+                <papertitle>LLM2Cert: LLM Synthesis of Certificates with SMT/Lean Verification</papertitle>
+              </a>
+              <br />
+              <a target="_blank" href="https://github.com/Zhipeng0727">Zhipeng Cao</a>*, <strong>Peiyang Song</strong>*, <a target="_blank" href="https://www.vertovec.info/">Nikolaus Vertovec</a>, <a target="_blank" href="https://github.com/weiru-cui">Weiru Cui</a>, <a target="_blank" href="https://zhihaoyang30.github.io/">Zhihao Yang</a>, <a target="_blank" href="https://orcid.org/0009-0009-4901-5661">Mingkang Liu</a>, <a target="_blank" href="https://orcid.org/0009-0004-4998-0844">Luxia Lin</a>, <a target="_blank" href="https://lcs.ios.ac.cn/~xuebai/">Bai Xue</a>†, and <a target="_blank" href="https://www.cs.ox.ac.uk/people/alessandro.abate/home.html">Alessandro Abate</a>† (* <strong>Equal Contribution</strong>, † Equal Advising)
+              <br />
+              <em>International Conference on Learning Representations (ICLR)</em>, 2027
+              <br />
+              <a target="_blank" href="https://arxiv.org/abs/2610.30524">arXiv</a>
+              /
+              <a target="_blank" href="https://formalcert-ai.github.io/llm2cert/">project</a>
+              /
+              <a target="_blank" href="https://github.com/FormalCert-AI/llm2cert/">code</a>
+              /
+              <a target="_blank" href="https://huggingface.co/datasets/FormalCert-AI/DynaCertBench">dataset</a>
+              <p></p>
+              <p>
+                Lyapunov functions and barrier certificates formally guarantee that dynamical systems are stable and safe, but solver-based pipelines scale poorly beyond low-dimensional polynomial systems. LLM2Cert has LLMs synthesize candidate certificates and routes each proof obligation to an SMT solver or a Lean proof-repair agent, verifying 77.1% of our new 105-instance DynaCertBench, a 17.1-point gain over one-shot proposal.
+              </p>
+            </td>
+          </tr>
+
+		  <tr onmouseout="representational_stop()" onmouseover="representational_start()" id="representational">
+            <td style="padding:5px;width:17%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='representational_image'>
+                  <img src='images/representational_control-1.png' width="150">
+                </div>
+                <img src='images/representational_control-2.png' width="150">
+              </div>
+              <script type="text/javascript">
+                function representational_start() {
+                  document.getElementById('representational_image').style.opacity = "1";
+                }
+                function representational_stop() {
+                  document.getElementById('representational_image').style.opacity = "0";
+                }
+                representational_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:83%;vertical-align:middle">
+              <a target="_blank" href="https://arxiv.org/abs/2610.04125">
+                <papertitle>Representational Control over Self-Report &amp; Behavior Coherence in LLM Risk-Taking</papertitle>
+              </a>
+              <br />
+              <a target="_blank" href="https://www.rkocielnik.com/">Rafal D. Kocielnik</a>, <strong>Peiyang Song</strong>, <a target="_blank" href="https://pengrui-han.github.io/">Pengrui Han</a>, <a target="_blank" href="https://myrl.marmarel.is/">Myrl G. Marmarelis</a>, <a target="_blank" href="https://www.chia.cam.ac.uk/team/ramit-debnath">Ramit Debnath</a>, <a target="_blank" href="https://www.deanmobbslab.com/people">Dean Mobbs</a>, and <a target="_blank" href="https://www.rmichaelalvarez.com/">R. Michael Alvarez</a>
+              <br />
+              <em>International Conference on Learning Representations (ICLR)</em>, 2027
+              <br />
+              <a target="_blank" href="https://arxiv.org/abs/2610.04125">arXiv</a>
+              /
+              <a target="_blank" href="https://psychology-of-ai.github.io/representational-control.html">project</a>
+              <p></p>
+              <p>
+                Is the gap between what LLMs say about themselves and how they act a prompting artifact, or does it live in their representations? Steering risk-taking across four open-weight LLMs, we find that trait-description directions move self-reports but leave behavior at chance, while directions from the model's own choices do the reverse. Composing the two lets us impose coherence or reverse it: flipping one direction's sign makes reported and enacted risk point opposite ways in 69-89% of cases.
+              </p>
+            </td>
+          </tr>
 
 		  <tr onmouseout="self_awareness_stop()" onmouseover="self_awareness_start()" id="self_awareness">
             <td style="padding:5px;width:17%;vertical-align:middle">
@@ -205,47 +283,6 @@
             </td>
           </tr>
 
-		  <tr onmouseout="llm2cert_stop()" onmouseover="llm2cert_start()" id="llm2cert">
-            <td style="padding:5px;width:17%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='llm2cert_image'>
-                  <img src='images/llm2cert-1.png' width="150">
-                </div>
-                <img src='images/llm2cert-2.png' width="150">
-              </div>
-              <script type="text/javascript">
-                function llm2cert_start() {
-                  document.getElementById('llm2cert_image').style.opacity = "1";
-                }
-                function llm2cert_stop() {
-                  document.getElementById('llm2cert_image').style.opacity = "0";
-                }
-                llm2cert_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:83%;vertical-align:middle">
-              <a target="_blank" href="https://arxiv.org/abs/2610.30524">
-                <papertitle>LLM2Cert: LLM Synthesis of Certificates with SMT/Lean Verification</papertitle>
-              </a>
-              <br />
-              <a target="_blank" href="https://github.com/Zhipeng0727">Zhipeng Cao</a>*, <strong>Peiyang Song</strong>*, <a target="_blank" href="https://www.vertovec.info/">Nikolaus Vertovec</a>, <a target="_blank" href="https://github.com/weiru-cui">Weiru Cui</a>, <a target="_blank" href="https://zhihaoyang30.github.io/">Zhihao Yang</a>, <a target="_blank" href="https://orcid.org/0009-0009-4901-5661">Mingkang Liu</a>, <a target="_blank" href="https://orcid.org/0009-0004-4998-0844">Luxia Lin</a>, <a target="_blank" href="https://lcs.ios.ac.cn/~xuebai/">Bai Xue</a>†, and <a target="_blank" href="https://www.cs.ox.ac.uk/people/alessandro.abate/home.html">Alessandro Abate</a>† (* <strong>Equal Contribution</strong>, † Equal Advising)
-              <br />
-              <em>Preprint</em>, 2026
-              <br />
-              <a target="_blank" href="https://arxiv.org/abs/2610.30524">arXiv</a>
-              /
-              <a target="_blank" href="https://formalcert-ai.github.io/llm2cert/">project</a>
-              /
-              <a target="_blank" href="https://github.com/FormalCert-AI/llm2cert/">code</a>
-              /
-              <a target="_blank" href="https://huggingface.co/datasets/FormalCert-AI/DynaCertBench">dataset</a>
-              <p></p>
-              <p>
-                Lyapunov functions and barrier certificates formally guarantee that dynamical systems are stable and safe, but solver-based pipelines scale poorly beyond low-dimensional polynomial systems. LLM2Cert has LLMs synthesize candidate certificates and routes each proof obligation to an SMT solver or a Lean proof-repair agent, verifying 77.1% of our new 105-instance DynaCertBench, a 17.1-point gain over one-shot proposal.
-              </p>
-            </td>
-          </tr>
-
 		  <tr onmouseout="epi_stop()" onmouseover="epi_start()" id="epi">
             <td style="padding:5px;width:17%;vertical-align:middle">
               <div class="one">
@@ -281,43 +318,6 @@
               <p></p>
               <p>
                 Long-horizon research outgrows any single model session. Épi is an autonomous research agent that persists across sessions through research history, hierarchical memory, branching, and independent review. It has set 120 records across 20 problem families and given a computer-assisted proof of a case of Tuza's conjecture, while its coding variant, Épi-turbo, beats Codex on FrontierOR at 64% of the model cost.
-              </p>
-            </td>
-          </tr>
-
-		  <tr onmouseout="representational_stop()" onmouseover="representational_start()" id="representational">
-            <td style="padding:5px;width:17%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='representational_image'>
-                  <img src='images/representational_control-1.png' width="150">
-                </div>
-                <img src='images/representational_control-2.png' width="150">
-              </div>
-              <script type="text/javascript">
-                function representational_start() {
-                  document.getElementById('representational_image').style.opacity = "1";
-                }
-                function representational_stop() {
-                  document.getElementById('representational_image').style.opacity = "0";
-                }
-                representational_stop()
-              </script>
-            </td>
-            <td style="padding:20px;width:83%;vertical-align:middle">
-              <a target="_blank" href="https://arxiv.org/abs/2610.04125">
-                <papertitle>Representational Control over Self-Report &amp; Behavior Coherence in LLM Risk-Taking</papertitle>
-              </a>
-              <br />
-              <a target="_blank" href="https://www.rkocielnik.com/">Rafal D. Kocielnik</a>, <strong>Peiyang Song</strong>, <a target="_blank" href="https://pengrui-han.github.io/">Pengrui Han</a>, <a target="_blank" href="https://myrl.marmarel.is/">Myrl G. Marmarelis</a>, <a target="_blank" href="https://www.chia.cam.ac.uk/team/ramit-debnath">Ramit Debnath</a>, <a target="_blank" href="https://www.deanmobbslab.com/people">Dean Mobbs</a>, and <a target="_blank" href="https://www.rmichaelalvarez.com/">R. Michael Alvarez</a>
-              <br />
-              <em>Preprint</em>, 2026
-              <br />
-              <a target="_blank" href="https://arxiv.org/abs/2610.04125">arXiv</a>
-              /
-              <a target="_blank" href="https://psychology-of-ai.github.io/representational-control.html">project</a>
-              <p></p>
-              <p>
-                Is the gap between what LLMs say about themselves and how they act a prompting artifact, or does it live in their representations? Steering risk-taking across four open-weight LLMs, we find that trait-description directions move self-reports but leave behavior at chance, while directions from the model's own choices do the reverse. Composing the two lets us impose coherence or reverse it: flipping one direction's sign makes reported and enacted risk point opposite ways in 69-89% of cases.
               </p>
             </td>
           </tr>
